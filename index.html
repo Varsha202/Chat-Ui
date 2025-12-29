@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html class="scroll-smooth">
+<head>
+  <title>Chat AI</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="chat-container">
+
+  <!-- Chat Header -->
+  <div class="chat-header">
+    <div class="user-info">
+      <div class="avatar">AI</div>
+      <div>
+        <h3>Chat AI</h3>
+        <div class="status-indicator">
+          <div class="status-dot"></div>
+          <span>Online</span>
+        </div>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button class="icon-btn">🔇</button>
+      <button class="icon-btn">⚙️</button>
+    </div>
+  </div>
+
+  <!-- Messages Area -->
+  <div class="messages-area">
+    
+    <div class="message ai-message">
+      <div class="avatar-small">AI</div>
+      <div class="message-bubble">
+        <p>Hello! I'm your AI assistant. How can I help you today?</p>
+      </div>
+    </div>
+
+    <div class="message user-message">
+      <div class="message-bubble">
+        <p>Can you help me with React Native debugging?</p>
+      </div>
+    </div>
+
+    <div class="message ai-message">
+      <div class="avatar-small">AI</div>
+      <div class="message-bubble">
+        <p>Absolutely! Here are common React Native debugging tips:</p>
+        <ul>
+          <li>Enable React Native Debugger</li>
+          <li>Check Metro bundler logs</li>
+          <li>Use Flipper for network inspection</li>
+          <li>Clear cache: <code>npx react-native start --reset-cache</code></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="message user-message">
+      <div class="message-bubble">
+        <p>Thanks! What about LeetCode practice tips?</p>
+      </div>
+    </div>
+
+    <div class="message ai-message">
+      <div class="avatar-small">AI</div>
+      <div class="message-bubble">
+        <p>LeetCode tips:</p>
+        <div class="quick-stats">
+          <div class="stat-item">
+            <div class="stat-icon">📱</div>
+            <div>Mobile</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon">⚡</div>
+            <div>Fast</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Input Area -->
+  <div class="input-section">
+    <div class="input-actions">
+      <button class="icon-btn">😊</button>
+      <button class="icon-btn">📎</button>
+    </div>
+    <input type="text" placeholder="Type your message..." class="message-input">
+    <button class="send-button">➤</button>
+  </div>
+
+</div>
+
+</body>
+</html>
